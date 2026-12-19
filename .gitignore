@@ -3,7 +3,7 @@ node_modules/
 Skillz/
 
 # Quell-Meshes und obj2model-Ausgabe: gross und binaer, die fertigen
-# Modelle liegen als .js in .idea/html5canvasAnimations/modelle/
+# Modelle liegen als .js in src/modelle/
 stlFiles/
 cutStlFiles/
 objFiles/
@@ -13,15 +13,13 @@ obj2model/
 # Dezimier-Zwischenstufen: beim Suchen nach dem richtigen GITTER entstehen
 # mehrere Varianten desselben Modells, gerendert wird am Ende genau eine.
 # Explizit aufgezaehlt, weil den Namen nicht anzusehen ist welche gemeint sind.
-.idea/html5canvasAnimations/modelle/pochita128.js
-.idea/html5canvasAnimations/modelle/pochita256.js
-.idea/html5canvasAnimations/modelle/forMax00.js
+src/modelle/pochita128.js
+src/modelle/pochita256.js
+src/modelle/forMax00.js
 
 # Undezimiertes Original, 41 MB — vier Mal groesser als das groesste getrackte
 # Modell und weit ueber dem, was der Renderer packt. Bleibt lokal.
-.idea/html5canvasAnimations/modelle/duoOG.js
-# IDE-Dateien bleiben lokal, der Renderer-Ordner darin gehoert ins Repo
-.idea/*
-!.idea/html5canvasAnimations/
-.idea/html5canvasAnimations/*.iml
-.idea/html5canvasAnimations/modules.xml
+src/modelle/duoOG.js
+
+# IDE-Dateien bleiben lokal
+.idea/

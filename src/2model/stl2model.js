@@ -40,13 +40,13 @@ const STL_QUELLE = "./stlFiles/Duo Baldurs Gate.stl"
 // Der Ordner wird angelegt falls es ihn nicht gibt.
 // Standard ist direkt der Modellordner des Renderers — dann entfaellt das
 // Herueberschieben von Hand.
-const AUSGABE_ORDNER = "./.idea/html5canvasAnimations/modelle";
+const AUSGABE_ORDNER = "./src/modelle";
 
 // Die Namensliste des Renderers. Jeder erzeugte Name wird dort eingetragen,
 // falls er noch fehlt — sonst kennt importModel das neue Modell nicht.
 // Muss zu AUSGABE_ORDNER passen: die Liste laedt "./modelle/<name>.js"
 // relativ zu sich selbst.
-const MODELLE_JS = "./.idea/html5canvasAnimations/modelle.js";
+const MODELLE_JS = "./src/modelle.js";
 
 // Name der Konstante in der erzeugten Datei UND ihr Dateiname.
 // Leer lassen ("") = wird aus dem .stl-Dateinamen abgeleitet.
