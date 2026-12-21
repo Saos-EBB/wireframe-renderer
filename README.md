@@ -51,7 +51,7 @@ Browsers block ES modules over `file://`, so use a local server:
 npx serve src
 ```
 
-The demo uses the example models in `src/modelle/` (default `pochita30`, about 0.8 MB of model data in total). To switch, change the name in `src/renderer.js` at `importModel(...)`. The converters write into `src/modelle/` and register themselves in `src/modelle.js`; adjust the path constants at the top of each script first. A CT demo follows.
+The demo uses the models in `src/modelle/`: my own hand-written models `saos` (default), `cube`, `pyramid` and `zyl` (cylinder), plus three Pochita meshes in different resolutions (`pochita10/30/64`, about 0.8 MB of model data in total). To switch, change the name in `src/renderer.js` at `importModel(...)`. The converters write into `src/modelle/` and register themselves in `src/modelle.js`; adjust the path constants at the top of each script first. A CT demo follows.
 
 ## Project structure
 

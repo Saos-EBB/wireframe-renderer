@@ -1,5 +1,9 @@
 # Build Log
 
+## 2026-12-21 — feat(modelle): eigene Modelle cube, pyramid, zyl, saos zurück, saos als Start
+**Was:** Die vier handgeschriebenen Modelle aus dem ersten Commit (85fa4a6) liegen wieder in `src/modelle/` und stehen in der Namensliste vor den drei Pochitas, damit die Demo eigene Modelle zeigt. Startmodell `saos` ohne die alte Start-Drehung (die war auf den entfernten Schädel eingestellt), `dz` von 2.5 auf 4, weil `saos` mit x -3..3 sonst über den Rand ragt. Beispiel-Pfade in `stl2model.js`/`cutInHalf.js` zeigen nicht mehr auf `skull`. README EN/DE nennt die Demo-Modelle.
+**Nicht gebaut:** kein Modell-Umschalter in der Oberfläche, keine neue Start-Drehung für `saos`; im Browser nicht geprüft, nur `node --check` und Laden aller sieben Modelle in Node.
+
 ## 2026-08-09 — refactor(tools): Konverter in eigenen 2model-Ordner
 **Was:** `obj2model.js` und `stl2model.js` liegen jetzt in
 `html5canvasAnimations/2model/` statt neben dem Renderer. Reines Verschieben, Git

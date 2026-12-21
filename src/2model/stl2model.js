@@ -6,9 +6,9 @@
 //  gruener Pfeil. Fertig. Kein Argument, keine Kommandozeile.
 //
 //  Das Ergebnis ist eine Datei mit  { vs: [...], fs: [...] }  und einem
-//  export default — genau wie cube.js oder skull.js. Danach in modelle.js
+//  export default — genau wie cube.js oder saos.js. Danach in modelle.js
 //  den Namen in die Liste eintragen, dann im Renderer:
-//      const model = await importModel("skull")
+//      const model = await importModel("saos")
 //
 //  LAEUFT NICHT? Wenn Node "require is not defined" meldet, hat deine
 //  package.json  "type": "module". Dann diese Datei in stl2model.CJS

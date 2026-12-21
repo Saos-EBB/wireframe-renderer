@@ -28,7 +28,7 @@
 // Relativ geht auch, wird dann aber von genau diesem Working directory
 // aus gezaehlt, nicht vom Speicherort dieser Datei.
 // Findet er nichts, meldet Node ENOENT mit dem Pfad den er gesucht hat.
-const STL_DATEI = "./stlFiles/skull.stl";
+const STL_DATEI = "./stlFiles/model.stl";
 
 // Zellen pro laengster Achse — DER Hebel. Die Zellgroesse ist die groesste
 // Bounding-Box-Ausdehnung geteilt durch diesen Wert, alle Ecken in derselben

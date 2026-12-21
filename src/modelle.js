@@ -3,6 +3,10 @@
 // Nur die Namen, keine statischen Imports: sonst laedt der Browser beim
 // Seitenaufruf ALLE Modelle, um eins zu zeigen.
 const models = [
+    "saos",
+    "cube",
+    "pyramid",
+    "zyl",
     "pochita10",
     "pochita30",
     "pochita64",

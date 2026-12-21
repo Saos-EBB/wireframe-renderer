@@ -71,19 +71,19 @@ const SHADES = [
     "#062647",
 ]
 
-let dz = 2.5;  // wo start ??
+let dz = 4;  // wo start ?? — 4, damit saos (x -3..3) ganz ins Bild passt
 
 // 'Modelle ' ----------------------------------------
 // await, weil importModel jetzt dynamisch nachlaedt. Modell und mesh MUESSEN
 // vor den Maus-Listenern stehen: die feuern sonst waehrend des await und
 // greifen auf ein noch nicht initialisiertes mesh zu.
-const model = await importModel("pochita30");
+const model = await importModel("saos");
 const fs = model.fs
 //----------------------------------------------------
 
-// Orientierung als bereits gedrehte Vertizes. Start = dein Preset, einmal
-// eingebacken. Danach dreht nur noch das Ziehen weiter.
-let mesh = model.vs.map(v => rotate(rotate(v, 5.5, ["x", "z"]), 4.678, ["x", "y"]))
+// Orientierung als Kopie der Vertizes, ohne Start-Drehung: das Modell steht so,
+// wie es in der Datei liegt. Danach dreht nur das Ziehen weiter.
+let mesh = model.vs.map(v => ({...v}))
 
 // --- Cutaway: eine Schnittebene laesst eine Haelfte weg, damit man ins Modell
 // hineinsieht. Getestet wird auf den ROHEN Modellkoordinaten, also vor der
